@@ -55,13 +55,13 @@ npm run dev
 
 | Method | Endpoint | Description | Auth |
 |---|---|---|---|
-| POST | `/api/auth/register` | Register new user | ❌ |
-| POST | `/api/auth/verify-otp` | Verify email OTP | ❌ |
-| POST | `/api/auth/resend-otp` | Resend OTP | ❌ |
-| POST | `/api/auth/login` | Email/password login | ❌ |
-| POST | `/api/auth/social-login` | Firebase social login | ❌ |
-| POST | `/api/auth/forgot-password` | Request password reset | ❌ |
-| POST | `/api/auth/reset-password` | Reset password with token | ❌ |
+| POST | `/api/auth/register` | Register new user | ✅ |
+| POST | `/api/auth/verify-otp` | Verify email OTP | ✅ |
+| POST | `/api/auth/resend-otp` | Resend OTP | ✅ |
+| POST | `/api/auth/login` | Email/password login | ✅ |
+| POST | `/api/auth/social-login` | Firebase social login | ✅ |
+| POST | `/api/auth/forgot-password` | Request password reset | ✅ |
+| POST | `/api/auth/reset-password` | Reset password with token | ✅ |
 | POST | `/api/auth/accept-terms` | Accept terms of service | ✅ |
 | GET | `/api/users/me` | Get current user | ✅ |
 | PATCH | `/api/users/me` | Update current user | ✅ |
